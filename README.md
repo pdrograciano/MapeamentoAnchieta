@@ -2,6 +2,8 @@
 
 Aplicativo de realidade aumentada por localização para o Campus Prof. Pedro C. Fornari, em Jundiaí. Atividade 03 de MVRA.
 
+[Baixar o APK Android na página de versões](https://github.com/pdrograciano/MapeamentoAnchieta/releases).
+
 ## Testar no campus
 
 1. Instale o APK em um Android 10 ou superior com câmera, GPS e sensor de orientação. Abra **MapeamentoAnchieta** e permita a câmera e a localização exata durante o uso.
@@ -16,7 +18,7 @@ Aplicativo de realidade aumentada por localização para o Campus Prof. Pedro C.
 - No Inspector, o objeto **Mapeamento Anchieta** reúne a câmera, o prefab do pino, o catálogo e o material de fundo.
 - `Assets/Mapeamento/PontosCampus.json` contém latitude e longitude dos centros dos contornos. Os IDs apontam para os objetos correspondentes do [OpenStreetMap](https://www.openstreetmap.org/way/326572858).
 - `GeoCampus.cs` calcula distância e azimute. `CampusAR.cs` combina esses dados com a direção da câmera. `CameraFundo.shader` orienta e dimensiona a imagem ao fundo.
-- O código Java do sensor Android está em `CodigoNativo/AnchietaSensors.java`. O JAR compilado fica em `Assets/Plugins/Android`. A integração experimental com Core Motion está em `Assets/Plugins/iOS`.
+- O código Java do sensor Android está em `CodigoNativo/AnchietaSensors.java`. A biblioteca AAR em `Assets/Plugins/Android` inclui o código compilado e o manifesto de permissões. A integração experimental com Core Motion está em `Assets/Plugins/iOS`.
 - Em **File → Build Profiles**, selecione Android. Com Android Build Support, SDK, NDK e OpenJDK instalados, use **Mapeamento → Gerar APK Android**. O APK é gravado ao lado da pasta do projeto. Para iPhone, o projeto inclui a integração de sensores e descrições de uso. A compilação, assinatura e instalação requerem validação em um Mac com Xcode.
 
 ## Precisão
